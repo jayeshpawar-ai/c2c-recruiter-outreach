@@ -1,0 +1,24 @@
+Ravi Patel
+
+Senior Technical Recruiter at Acme Staffing
+
+
+Java Developer (Spring Boot) - Dallas, TX
+Long-term contract, rate $60/hr on C2C.
+Skills: Java 11, Spring Boot, Microservices, AWS, Docker.
+Interested candidates can share a profile at ravi.patel@example.com
+---
+Maria Gomez
+
+Talent Acquisition Manager at Example Tech
+
+
+Full Stack Java Developer - Austin, TX (Remote)
+C2C or W2 accepted. Java, Spring Boot, React, PostgreSQL, Kafka.
+Please send your resume to maria.gomez@example.com
+---
+Hotlist available: Java consultants, immediate joiners.
+Open to C2C. Contact sales@example.com
+---
+Java Developer needed in Pune, India. Onsite, immediate joiners.
+Send CV to hr@example.com

@@ -1,0 +1,9 @@
+Subject: Interested in {job} role
+Hello {name},
+
+I saw your post about the {job} opening{at_company}.{hook} I am interested and have attached my resume.
+
+Please let me know a good time to talk. If you would rather not receive emails from me, just reply and I will not contact you again.
+
+Thanks,
+{sender}

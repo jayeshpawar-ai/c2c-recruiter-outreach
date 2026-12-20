@@ -1,0 +1,8 @@
+Hello {name},
+
+I wanted to follow up on my earlier note about the {job} role. I am still interested, and my resume is attached again for your convenience.
+
+If the position has been filled, or you would rather not hear from me, just let me know and I will not contact you again.
+
+Thanks,
+{sender}

@@ -1,0 +1,18 @@
+# Database
+*.db
+
+# Personal information
+resume/
+email_sent_history.csv
+recruiters.csv
+targets.csv
+
+# Local data
+posts.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
